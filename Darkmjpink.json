@@ -1,0 +1,59 @@
+{
+  "name": "Pink MJ Dark",
+  "description": "Dark theme with hot pink accents + MJ background",
+  "authors": [
+    {
+      "name": "Grok",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#1a0f14"],
+    "BACKGROUND_SECONDARY": ["#24151c"],
+    "BACKGROUND_SECONDARY_ALT": ["#2e1a24"],
+    "BACKGROUND_TERTIARY": ["#3a1f2e"],
+    "BACKGROUND_ACCENT": ["#ff4d8d"],
+    "BACKGROUND_FLOATING": ["#2a1520"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#1a0f14"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#24151c"],
+    "BACKGROUND_MODIFIER_HOVER": ["#ff4d8d30"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#ff4d8d45"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#ff4d8d55"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#ff4d8d"],
+    "BACKGROUND_NESTED_FLOATING": ["#2a1520"],
+    "BACKGROUND_MESSAGE_HOVER": ["#ff4d8d25"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#2a1520"],
+    "CHAT_BACKGROUND": ["#1a0f14"],
+    "HEADER_PRIMARY": ["#ffffff"],
+    "HEADER_SECONDARY": ["#ffb3d1"],
+    "TEXT_NORMAL": ["#ffffff"],
+    "TEXT_MUTED": ["#c9a0b0"],
+    "TEXT_LINK": ["#ff6b9d"],
+    "INTERACTIVE_NORMAL": ["#ffb3d1"],
+    "INTERACTIVE_HOVER": ["#ff4d8d"],
+    "INTERACTIVE_ACTIVE": ["#ff4d8d"],
+    "INTERACTIVE_MUTED": ["#8a5a6a"],
+    "CHANNELS_DEFAULT": ["#e0a0b5"],
+    "CHANNEL_ICON": ["#ff4d8d"],
+    "CONTROL_BRAND_FOREGROUND": ["#ff4d8d"],
+    "CONTROL_BRAND_FOREGROUND_NEW": ["#ff4d8d"]
+  },
+  "rawColors": {
+    "PRIMARY_DARK": "#1a0f14",
+    "PRIMARY_DARK_100": "#ffffff",
+    "PRIMARY_DARK_200": "#ffb3d1",
+    "PRIMARY_DARK_300": "#c9a0b0",
+    "PRIMARY_DARK_400": "#a07080",
+    "PRIMARY_DARK_500": "#8a5a6a",
+    "PRIMARY_DARK_600": "#5a3040",
+    "PRIMARY_DARK_700": "#3a1f2e",
+    "PRIMARY_DARK_800": "#2a1520",
+    "PRIMARY_DARK_900": "#1a0f14",
+    "BRAND": "#ff4d8d",
+    "BRAND_NEW": "#ff4d8d"
+  },
+  "plus": {
+    "version": 0
+  }
+}
